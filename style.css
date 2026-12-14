@@ -332,7 +332,7 @@ html[data-mode="light"] .seg button.on{color:#fff}
 /* ================= توست ================= */
 .toast{
   position:fixed;left:50%;transform:translateX(-50%);
-  top:calc(var(--sat) + 76px);z-index:80;pointer-events:none;
+  top:calc(var(--sat) + 6px);z-index:80;pointer-events:none;
   padding:10px 16px;border-radius:14px;font-size:13px;font-weight:600;
   background:color-mix(in srgb, var(--text) 92%, transparent);color:var(--bg);
   box-shadow:0 14px 30px -12px rgba(0,0,0,.6);animation:toastin .2s ease both;max-width:82vw;text-align:center;
