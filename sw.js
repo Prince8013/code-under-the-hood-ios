@@ -1,7 +1,7 @@
 /* الكود تحت الكبوت · نسخة الموبايل — عامل الخدمة.
    بيخزّن كل ملفات التطبيق عشان يفتح بدون إنترنت من أول مرة. الطقس بس بيمرق على الشبكة
    وبيرجع لآخر قراءة محفوظة لو مفيش نت. */
-var CACHE = 'cuth-ios-v1';
+var CACHE = 'cuth-ios-v2';
 var ASSETS = [
   './', 'index.html', 'style.css', 'theme.js', 'app.js', 'manifest.webmanifest',
   'img/car-silver.webp', 'img/car-white.webp', 'img/car-black.webp', 'img/car-platinum.webp',
