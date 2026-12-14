@@ -6,7 +6,7 @@ window.THEMES = {
   cabin: {
     name: 'ليل الكابينة', tag: 'هوية 2.40.5', radius: 26,
     dark: {
-      bg: '#071018', bg2: '#04080D', panel: 'rgba(19,40,58,.62)', panel2: 'rgba(10,20,29,.78)',
+      bg: '#071018', bg2: '#04080D', panel: 'rgba(22,46,66,.86)', panel2: 'rgba(12,25,35,.92)',
       line: 'rgba(247,241,231,.10)', text: '#F7F1E7', muted: '#B8C8D6',
       accent: '#E8B86A', accent2: '#6FE0D1',
       glow1: 'rgba(232,184,106,.16)', glow2: 'rgba(111,224,209,.10)',
@@ -44,7 +44,7 @@ window.THEMES = {
   cobalto: {
     name: 'كوبالتو', tag: 'أزرق ليل', radius: 26,
     dark: {
-      bg: '#060B18', bg2: '#03060F', panel: 'rgba(61,123,255,.10)', panel2: 'rgba(6,11,24,.85)',
+      bg: '#060B18', bg2: '#03060F', panel: 'rgba(26,48,92,.78)', panel2: 'rgba(8,15,31,.9)',
       line: 'rgba(143,211,255,.20)', text: '#EAF0FF', muted: '#8494B5',
       accent: '#3D7BFF', accent2: '#8FD3FF',
       glow1: 'rgba(61,123,255,.26)', glow2: 'rgba(143,211,255,.14)',

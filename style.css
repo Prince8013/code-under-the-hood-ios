@@ -36,6 +36,13 @@ b{font-weight:700}
 .greet{font-size:12.5px;color:var(--muted);letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .clock{font-size:38px;line-height:1.02;font-weight:800;letter-spacing:-1.6px;font-variant-numeric:tabular-nums;margin-top:1px}
 .date{font-size:12.5px;color:var(--muted);margin-top:2px}
+/* في الوضع المثبّت iOS بيرسم ساعة في شريط الحالة فوق، فساعة التطبيق بتتشال عشان الوقت مايتكررش */
+html.standalone .clock{display:none}
+html.standalone .topbar{flex-wrap:wrap;row-gap:4px}
+html.standalone .tb-right{order:1;width:100%;justify-content:flex-end;padding-top:0}
+html.standalone .tb-left{order:2;width:100%}
+html.standalone .greet{font-size:19px;font-weight:800;letter-spacing:-.3px;color:var(--text);white-space:nowrap;line-height:1.25}
+html.standalone .date{margin-top:2px;font-size:13px}
 .tb-right{display:flex;align-items:center;gap:8px;padding-top:4px}
 .chip{
   display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 11px;border-radius:14px;
@@ -325,9 +332,9 @@ html[data-mode="light"] .seg button.on{color:#fff}
 /* ================= توست ================= */
 .toast{
   position:fixed;left:50%;transform:translateX(-50%);
-  bottom:calc(96px + var(--sab));z-index:80;pointer-events:none;
+  top:calc(var(--sat) + 76px);z-index:80;pointer-events:none;
   padding:10px 16px;border-radius:14px;font-size:13px;font-weight:600;
   background:color-mix(in srgb, var(--text) 92%, transparent);color:var(--bg);
   box-shadow:0 14px 30px -12px rgba(0,0,0,.6);animation:toastin .2s ease both;max-width:82vw;text-align:center;
 }
-@keyframes toastin{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes toastin{from{opacity:0;transform:translate(-50%,-8px)}to{opacity:1;transform:translate(-50%,0)}}

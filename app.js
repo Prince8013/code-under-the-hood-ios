@@ -470,7 +470,8 @@
     d.className = 'msg' + (me ? ' me' : '');
     d.innerHTML = (me ? '<span class="who">أنت</span>' : '<span class="who">زيكو</span>') + esc(text);
     $('chat').appendChild(d);
-    $('views').scrollTop = 99999;
+    /* تمرير صفحة زيكو بس لو هي المعروضة — غير كده كان بيسحب الشاشة الرئيسية لفوق */
+    if ($('page-ziko').classList.contains('on')) $('views').scrollTop = 99999;
     return d;
   }
   function zikoReply(q) {
@@ -705,6 +706,10 @@
     renderThemes(); renderMode(); renderVoice(); renderYesNo(); renderStatus();
     renderMaint(); paintCar(); renderWx(); renderGps();
     addMsg('أهلاً يا باشمهندس ' + (state.name || 'أحمد') + '! أنا زيكو، شغّال محلي جوه التطبيق من غير أي مفتاح ولا سيرفر.\n\nاسألني عن السرعة، الطقس، أقرب صيانة، أو قول «غيّر الثيم».', false);
+    $('views').scrollTop = 0;
+    var standalone = (window.navigator.standalone === true) ||
+      (window.matchMedia && (matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: fullscreen)').matches));
+    if (standalone) document.documentElement.classList.add('standalone');
     if (navigator.onLine) fetchWx(); else renderStatus();
     initSW();
     setTimeout(firstRun, 700);
