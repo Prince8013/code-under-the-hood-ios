@@ -1,0 +1,21 @@
+{
+  "id": "/code-under-the-hood-ios/",
+  "name": "الكود تحت الكبوت",
+  "short_name": "الكود تحت الكبوت",
+  "description": "نسخة الموبايل من الكود تحت الكبوت — تفتح كاملة الشاشة من الشاشة الرئيسية وتشتغل بدون إنترنت.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#071018",
+  "theme_color": "#071018",
+  "categories": ["auto", "navigation", "utilities"],
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
